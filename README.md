@@ -2,15 +2,19 @@
 
 Автономный Telegram-бот 24/7: каждые **10 минут** собирает свежие новости по твоим индексам и тикерам из Yahoo Finance RSS, переводит их на **русский язык**, проставляет хэштеги и публикует в `@buqa_news` без дубликатов.
 
-## Отслеживаемые активы (42 шт.)
+## Отслеживаемые активы (97 шт.)
 
 - **Индексы:** S&P 500 (`^GSPC`), Nasdaq 100 (`^NDX`), Russell 2000 (`^RUT`)
 - **Mag 7:** `AAPL`, `MSFT`, `NVDA`, `GOOGL`, `AMZN`, `META`, `TSLA`
-- **Полупроводники:** `AVGO`, `MRVL`, `ARM`, `MU`, `SKHY`, `AMD`, `INTC`
-- **AI, космос, облако и данные:** `ANT` (Anthropic), `SPCX` (SpaceX), `SNOW`, `NOW`, `ORCL`, `DDOG`, `PLTR`
-- **Приложения и платформы:** `APP`, `CRM`, `NFLX`, `UBER`, `U` (Unity), `RDDT`
-- **Кибербезопасность:** `PANW`, `CRWD`, `FTNT`, `NET`, `RBRK`
-- **Банки, Китай, Европа:** `JPM`, `BAC`, `GS`, `C`, `BABA`, `BIDU`, `SAP`
+- **Полупроводники, память, сети, дата-центры:** `AVGO`, `MRVL`, `ARM`, `MU`, `SKHY`, `AMD`, `INTC`, `TSM`, `SNDK`, `SNPS`, `ANET`, `NBIS` (Nebius), `OKLO`, `CORZ`, `QTS` *(через Google News RSS)*
+- **AI, космос, облако, SaaS, данные:** `ANT` (Anthropic), `SPCX` (SpaceX), `SNOW`, `NOW`, `ORCL`, `DDOG`, `PLTR`, `INTU`, `TEAM`, `MDB`, `MNDY` (Monday.com), `FDS`, `DUOL`, `RBLX`
+- **Приложения, медиа, игры:** `APP`, `CRM`, `NFLX`, `UBER`, `U` (Unity), `RDDT`, `PINS`, `DIS`, `ROKU`, `TTWO`
+- **Кибербезопасность:** `PANW`, `CRWD`, `FTNT`, `NET`, `RBRK`, `OKTA`
+- **Банки, платежи, брокеры, крипто:** `JPM`, `BAC`, `GS`, `C`, `MS`, `V`, `MA`, `IBKR`, `HOOD`, `COIN`, `CRCL`, `MSTR`, `XYZ` (Block, бывш. `SQ`), `AFRM`
+- **Ритейл и e-commerce:** `WMT`, `TGT`, `COST`, `SHOP`, `ETSY`, `CHWY`, `SE`
+- **Потребительский сектор и авто:** `MCD`, `SBUX`, `CMG`, `KO`, `PEP`, `CELH`, `NKE`, `LULU`, `EL`, `RACE`, `CVNA`, `RIVN`
+- **Фарма и здоровье:** `LLY`, `NVO`, `MRK`, `MRNA`, `HIMS`
+- **Китай и Европа:** `BABA`, `BIDU`, `PDD`, `SAP`
 
 Список легко менять в файле [`src/config.js`](src/config.js).
 

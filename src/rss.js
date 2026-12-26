@@ -1,4 +1,4 @@
-import { FEED_GROUPS, TAG_RULES } from './config.js';
+import { FEED_GROUPS, GOOGLE_NEWS_QUERIES, TAG_RULES } from './config.js';
 
 const USER_AGENT =
   'Mozilla/5.0 (compatible; BuqaNewsBot/1.0; +https://t.me/buqa_news)';
@@ -109,20 +109,31 @@ function parseRssItems(xml, fallbackTag) {
 
     if (!title || !link) continue;
 
-    // Skip generic Yahoo boilerplate or empty descriptions
-    const shortDesc =
-      description && description.toLowerCase() !== title.toLowerCase()
+    const sourceTag = extractTag(block, 'source');
+    const source = sourceTag ? stripTags(sourceTag) : extractSourceLabel(link);
+
+    // Strip redundant " - Publisher" suffix added by Google News RSS titles
+    const cleanTitle =
+      sourceTag && title.endsWith(` - ${sourceTag}`)
+        ? title.slice(0, -(` - ${sourceTag}`).length).trim()
+        : title;
+
+    // Skip generic Yahoo boilerplate or Google News echoed titles
+    const cleanDesc =
+      description &&
+      description.toLowerCase() !== cleanTitle.toLowerCase() &&
+      !description.startsWith(cleanTitle.slice(0, 40))
         ? description.slice(0, 360)
         : '';
 
-    const { tags, matchedDirectly } = detectTags(title, shortDesc, fallbackTag);
+    const { tags, matchedDirectly } = detectTags(cleanTitle, cleanDesc, fallbackTag);
 
     items.push({
       id: guid,
-      title,
-      description: shortDesc,
+      title: cleanTitle,
+      description: cleanDesc,
       link,
-      source: extractSourceLabel(link),
+      source,
       pubTs: Number.isFinite(pubTs) ? pubTs : Date.now(),
       tags,
       matchedDirectly,
@@ -132,11 +143,10 @@ function parseRssItems(xml, fallbackTag) {
   return items;
 }
 
-export async function fetchAllNews() {
-  const results = await Promise.allSettled(
-    FEED_GROUPS.map(async (group) => {
-      const encoded = group.symbols.map((s) => encodeURIComponent(s)).join(',');
-      const url = `https://feeds.finance.yahoo.com/rss/2.0/headline?s=${encoded}&region=US&lang=en-US`;
+async function fetchWithRetry(url, label, attempts = 2) {
+  let lastErr;
+  for (let i = 0; i < attempts; i++) {
+    try {
       const res = await fetch(url, {
         headers: {
           'User-Agent': USER_AGENT,
@@ -145,12 +155,39 @@ export async function fetchAllNews() {
         signal: AbortSignal.timeout(10000),
       });
       if (!res.ok) {
-        throw new Error(`RSS ${group.name} returned HTTP ${res.status}`);
+        lastErr = new Error(`${label} returned HTTP ${res.status}`);
+        if (res.status >= 500 || res.status === 429) {
+          await new Promise((r) => setTimeout(r, 400 * (i + 1)));
+          continue;
+        }
+        throw lastErr;
       }
-      const xml = await res.text();
-      return parseRssItems(xml, group.fallbackTag);
-    })
-  );
+      return await res.text();
+    } catch (err) {
+      lastErr = err;
+      if (i + 1 < attempts) {
+        await new Promise((r) => setTimeout(r, 400 * (i + 1)));
+      }
+    }
+  }
+  throw lastErr;
+}
+
+export async function fetchAllNews() {
+  const yahooTasks = FEED_GROUPS.map(async (group) => {
+    const encoded = group.symbols.map((s) => encodeURIComponent(s)).join(',');
+    const url = `https://feeds.finance.yahoo.com/rss/2.0/headline?s=${encoded}&region=US&lang=en-US`;
+    const xml = await fetchWithRetry(url, `RSS ${group.name}`);
+    return parseRssItems(xml, group.fallbackTag);
+  });
+
+  const googleTasks = GOOGLE_NEWS_QUERIES.map(async (feed) => {
+    const url = `https://news.google.com/rss/search?q=${encodeURIComponent(feed.query)}&hl=en-US&gl=US&ceid=US:en`;
+    const xml = await fetchWithRetry(url, `Google News ${feed.name}`);
+    return parseRssItems(xml, feed.fallbackTag);
+  });
+
+  const results = await Promise.allSettled([...yahooTasks, ...googleTasks]);
 
   // Deduplicate across groups by guid and canonical link/title
   const byId = new Map();
