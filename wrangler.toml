@@ -1,0 +1,21 @@
+name = "buqa-news-bot"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# Запуск каждые 10 минут 24/7 по UTC
+crons = ["*/10 * * * *"]
+
+[vars]
+TELEGRAM_CHANNEL_ID = "@buqa_news"
+MAX_POSTS_PER_RUN = "5"
+INITIAL_SEED_COUNT = "3"
+MAX_AGE_MINUTES = "180"
+DISPLAY_TZ = "Europe/Moscow"
+DISPLAY_TZ_LABEL = "МСК"
+
+# После создания KV (команда: npx wrangler kv namespace create NEWS_KV)
+# вставь полученный id ниже:
+[[kv_namespaces]]
+binding = "NEWS_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

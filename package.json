@@ -1,0 +1,16 @@
+{
+  "name": "buqa-news-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "24/7 Telegram news bot for @buqa_news with Russian translation every 10 minutes",
+  "scripts": {
+    "preview": "node scripts/run-once.mjs --dry-run",
+    "run-once": "node scripts/run-once.mjs",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev --test-scheduled"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
