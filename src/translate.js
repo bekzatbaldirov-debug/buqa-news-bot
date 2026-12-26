@@ -1,6 +1,6 @@
 const BATCH_SEP = '\n|||\n';
 
-async function translateWithGemini(items, apiKey) {
+async function translateWithGemini(items, apiKey, preferredModel) {
   const payload = items.map((item, idx) => ({
     i: idx,
     title: item.title,
@@ -10,45 +10,60 @@ async function translateWithGemini(items, apiKey) {
   const prompt = [
     'Ты финансовый редактор Telegram-канала про фондовый рынок США и технологии.',
     'Переведи и кратко адаптируй каждую новость на естественный, деловой русский язык.',
+    'Используй правильную биржевую терминологию (stock = акции/бумаги, а не запас; robotaxi = роботакси; earnings = отчётность и т.д.).',
     'Не выдумывай факты. Сохраняй тикеры и названия компаний понятными.',
     'Верни СТРОГО JSON-массив объектов вида [{"i":0,"titleRu":"...","descRu":"..."}] без markdown-обёрток.',
     'Данные:',
     JSON.stringify(payload),
   ].join('\n');
 
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          temperature: 0.2,
-          responseMimeType: 'application/json',
-        },
-      }),
-      signal: AbortSignal.timeout(15000),
-    }
-  );
+  const models = preferredModel
+    ? [preferredModel]
+    : ['gemini-3.5-flash-lite', 'gemini-3.8-flash'];
 
-  if (!res.ok) {
-    throw new Error(`Gemini HTTP ${res.status}`);
+  let lastError = null;
+  for (const model of models) {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            temperature: 0.2,
+            responseMimeType: 'application/json',
+          },
+        }),
+        signal: AbortSignal.timeout(15000),
+      }
+    );
+
+    if (!res.ok) {
+      lastError = new Error(`Gemini (${model}) HTTP ${res.status}`);
+      continue;
+    }
+
+    const data = await res.json();
+    const parts = data?.candidates?.[0]?.content?.parts || [];
+    const textPart = parts.find((p) => typeof p?.text === 'string' && p.text.trim());
+    const text = (textPart?.text || '[]').trim();
+    const parsed = JSON.parse(text);
+    if (!Array.isArray(parsed) || parsed.length !== items.length) {
+      lastError = new Error(`Gemini (${model}) returned unexpected JSON shape`);
+      continue;
+    }
+    return items.map((item, idx) => {
+      const row = parsed.find((x) => x.i === idx) || parsed[idx];
+      return {
+        ...item,
+        titleRu: String(row?.titleRu || item.title).trim(),
+        descriptionRu: String(row?.descRu || '').trim(),
+      };
+    });
   }
-  const data = await res.json();
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || '[]';
-  const parsed = JSON.parse(text);
-  if (!Array.isArray(parsed) || parsed.length !== items.length) {
-    throw new Error('Gemini returned unexpected JSON shape');
-  }
-  return items.map((item, idx) => {
-    const row = parsed.find((x) => x.i === idx) || parsed[idx];
-    return {
-      ...item,
-      titleRu: String(row?.titleRu || item.title).trim(),
-      descriptionRu: String(row?.descRu || '').trim(),
-    };
-  });
+
+  throw lastError || new Error('Gemini translation failed');
 }
 
 async function translateWithOpenAI(items, apiKey) {
@@ -163,7 +178,15 @@ export async function translateItems(items, env = {}) {
 
   if (env.GEMINI_API_KEY) {
     try {
-      return await translateWithGemini(items, env.GEMINI_API_KEY);
+      const translated = await translateWithGemini(
+        items,
+        env.GEMINI_API_KEY,
+        env.GEMINI_MODEL
+      );
+      console.log(
+        `Translated ${items.length} item(s) via Gemini (${env.GEMINI_MODEL || 'gemini-3.5-flash-lite'})`
+      );
+      return translated;
     } catch (err) {
       console.error('Gemini translation failed, falling back:', err.message);
     }
@@ -171,11 +194,14 @@ export async function translateItems(items, env = {}) {
 
   if (env.OPENAI_API_KEY) {
     try {
-      return await translateWithOpenAI(items, env.OPENAI_API_KEY);
+      const translated = await translateWithOpenAI(items, env.OPENAI_API_KEY);
+      console.log(`Translated ${items.length} item(s) via OpenAI (gpt-4o-mini)`);
+      return translated;
     } catch (err) {
       console.error('OpenAI translation failed, falling back:', err.message);
     }
   }
 
+  console.log(`Translated ${items.length} item(s) via Google Translate (free fallback)`);
   return translateWithGoogleFree(items);
 }
