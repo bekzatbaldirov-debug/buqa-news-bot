@@ -1,18 +1,23 @@
 const BATCH_SEP = '\n|||\n';
 
-async function translateWithGemini(items, apiKey, preferredModel) {
-  const payload = items.map((item, idx) => ({
-    i: idx,
-    title: item.title,
-    summary: item.description || '',
-  }));
+async function translateWithGemini(items, apiKey, preferredModel, options = {}) {
+  const titlesOnly = Boolean(options.titlesOnly);
+  const payload = items.map((item, idx) =>
+    titlesOnly
+      ? { i: idx, title: item.title }
+      : { i: idx, title: item.title, summary: item.description || '' }
+  );
 
   const prompt = [
     'Ты финансовый редактор Telegram-канала про фондовый рынок США и технологии.',
-    'Переведи и кратко адаптируй каждую новость на естественный, деловой русский язык.',
+    titlesOnly
+      ? 'Переведи каждый заголовок в ОДНУ короткую, ёмкую строку на естественном деловом русском языке (до ~95 символов, без воды и без точек в конце).'
+      : 'Переведи и кратко адаптируй каждую новость на естественный, деловой русский язык.',
     'Используй правильную биржевую терминологию (stock = акции/бумаги, а не запас; robotaxi = роботакси; earnings = отчётность и т.д.).',
     'Не выдумывай факты. Сохраняй тикеры и названия компаний понятными.',
-    'Верни СТРОГО JSON-массив объектов вида [{"i":0,"titleRu":"...","descRu":"..."}] без markdown-обёрток.',
+    titlesOnly
+      ? 'Верни СТРОГО JSON-массив объектов вида [{"i":0,"titleRu":"..."}] без markdown-обёрток.'
+      : 'Верни СТРОГО JSON-массив объектов вида [{"i":0,"titleRu":"...","descRu":"..."}] без markdown-обёрток.',
     'Данные:',
     JSON.stringify(payload),
   ].join('\n');
@@ -35,7 +40,7 @@ async function translateWithGemini(items, apiKey, preferredModel) {
             responseMimeType: 'application/json',
           },
         }),
-        signal: AbortSignal.timeout(15000),
+        signal: AbortSignal.timeout(25000),
       }
     );
 
@@ -58,7 +63,7 @@ async function translateWithGemini(items, apiKey, preferredModel) {
       return {
         ...item,
         titleRu: String(row?.titleRu || item.title).trim(),
-        descriptionRu: String(row?.descRu || '').trim(),
+        descriptionRu: titlesOnly ? '' : String(row?.descRu || '').trim(),
       };
     });
   }
@@ -173,7 +178,7 @@ async function translateWithGoogleFree(items) {
   return out;
 }
 
-export async function translateItems(items, env = {}) {
+export async function translateItems(items, env = {}, options = {}) {
   if (items.length === 0) return [];
 
   if (env.GEMINI_API_KEY) {
@@ -181,7 +186,8 @@ export async function translateItems(items, env = {}) {
       const translated = await translateWithGemini(
         items,
         env.GEMINI_API_KEY,
-        env.GEMINI_MODEL
+        env.GEMINI_MODEL,
+        options
       );
       console.log(
         `Translated ${items.length} item(s) via Gemini (${env.GEMINI_MODEL || 'gemini-3.5-flash-lite'})`
@@ -203,5 +209,8 @@ export async function translateItems(items, env = {}) {
   }
 
   console.log(`Translated ${items.length} item(s) via Google Translate (free fallback)`);
-  return translateWithGoogleFree(items);
+  const googleInput = options.titlesOnly
+    ? items.map((item) => ({ ...item, description: '' }))
+    : items;
+  return translateWithGoogleFree(googleInput);
 }

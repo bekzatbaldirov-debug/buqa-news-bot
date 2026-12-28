@@ -184,7 +184,10 @@ export async function fetchAllNews() {
   const googleTasks = GOOGLE_NEWS_QUERIES.map(async (feed) => {
     const url = `https://news.google.com/rss/search?q=${encodeURIComponent(feed.query)}&hl=en-US&gl=US&ceid=US:en`;
     const xml = await fetchWithRetry(url, `Google News ${feed.name}`);
-    return parseRssItems(xml, feed.fallbackTag);
+    const parsed = parseRssItems(xml, feed.fallbackTag).sort(
+      (a, b) => b.pubTs - a.pubTs
+    );
+    return feed.maxItems ? parsed.slice(0, feed.maxItems) : parsed;
   });
 
   const results = await Promise.allSettled([...yahooTasks, ...googleTasks]);

@@ -1,13 +1,13 @@
 # BUQA News Bot (`@buqa_news`)
 
-Автономный Telegram-бот 24/7: каждые **10 минут** собирает свежие новости по твоим индексам и тикерам из Yahoo Finance RSS, переводит их на **русский язык**, проставляет хэштеги и публикует в `@buqa_news` без дубликатов.
+Автономный Telegram-бот 24/7: каждые **4 часа (6 дайджестов в день)** собирает свежие новости по твоим индексам и компаниям из Yahoo Finance RSS и Google News RSS, переводит заголовки на **русский язык через Gemini AI**, группирует в компактный дайджест с хэштегами и публикует в `@buqa_news` без дубликатов. Также встроен **еженедельный equal-weighted трекер** для 3 портфелей (`src/baskets.js`).
 
-## Отслеживаемые активы (97 шт.)
+## Отслеживаемые активы (100 шт.)
 
 - **Индексы:** S&P 500 (`^GSPC`), Nasdaq 100 (`^NDX`), Russell 2000 (`^RUT`)
 - **Mag 7:** `AAPL`, `MSFT`, `NVDA`, `GOOGL`, `AMZN`, `META`, `TSLA`
-- **Полупроводники, память, сети, дата-центры:** `AVGO`, `MRVL`, `ARM`, `MU`, `SKHY`, `AMD`, `INTC`, `TSM`, `SNDK`, `SNPS`, `ANET`, `NBIS` (Nebius), `OKLO`, `CORZ`, `QTS` *(через Google News RSS)*
-- **AI, космос, облако, SaaS, данные:** `ANT` (Anthropic), `SPCX` (SpaceX), `SNOW`, `NOW`, `ORCL`, `DDOG`, `PLTR`, `INTU`, `TEAM`, `MDB`, `MNDY` (Monday.com), `FDS`, `DUOL`, `RBLX`
+- **Полупроводники, оборудование, память, сети, дата-центры:** `AVGO`, `MRVL`, `ARM`, `MU`, `SKHY`, `AMD`, `INTC`, `TSM`, `AMAT`, `LRCX`, `SNDK`, `SNPS`, `ANET`, `NBIS` (Nebius), `OKLO`, `CORZ`, `QTS` *(через Google News RSS)*
+- **AI, космос, облако, SaaS, данные:** `OpenAI` *(через Google News RSS)*, `ANT` (Anthropic), `SPCX` (SpaceX), `SNOW`, `NOW`, `ORCL`, `DDOG`, `PLTR`, `INTU`, `TEAM`, `MDB`, `MNDY` (Monday.com), `FDS`, `DUOL`, `RBLX`
 - **Приложения, медиа, игры:** `APP`, `CRM`, `NFLX`, `UBER`, `U` (Unity), `RDDT`, `PINS`, `DIS`, `ROKU`, `TTWO`
 - **Кибербезопасность:** `PANW`, `CRWD`, `FTNT`, `NET`, `RBRK`, `OKTA`
 - **Банки, платежи, брокеры, крипто:** `JPM`, `BAC`, `GS`, `C`, `MS`, `V`, `MA`, `IBKR`, `HOOD`, `COIN`, `CRCL`, `MSTR`, `XYZ` (Block, бывш. `SQ`), `AFRM`
@@ -16,7 +16,7 @@
 - **Фарма и здоровье:** `LLY`, `NVO`, `MRK`, `MRNA`, `HIMS`
 - **Китай и Европа:** `BABA`, `BIDU`, `PDD`, `SAP`
 
-Список легко менять в файле [`src/config.js`](src/config.js).
+Список тикеров — [`src/config.js`](src/config.js), 3 портфеля для еженедельного отчёта — [`src/baskets.js`](src/baskets.js).
 
 ## Подготовка бота в Telegram (1 раз)
 

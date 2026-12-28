@@ -74,6 +74,11 @@ export const FEED_GROUPS = [
     fallbackTag: '#Глобальные',
     symbols: ['BABA', 'BIDU', 'PDD', 'SAP'],
   },
+  {
+    name: 'semis_equipment',
+    fallbackTag: '#Чипы',
+    symbols: ['AMAT', 'LRCX'],
+  },
 ];
 
 // Google News RSS supplements for private/delisted names with 0 items on Yahoo Finance RSS.
@@ -82,6 +87,13 @@ export const GOOGLE_NEWS_QUERIES = [
     name: 'qts',
     fallbackTag: '#QTS',
     query: '"QTS Data Centers" OR "QTS Realty" when:2d',
+    maxItems: 5,
+  },
+  {
+    name: 'openai',
+    fallbackTag: '#OPENAI',
+    query: 'OpenAI when:1d',
+    maxItems: 10,
   },
 ];
 
@@ -111,6 +123,8 @@ export const TAG_RULES = [
   { tag: '#AMD', names: [/\bamd\b/, /\badvanced\s+micro\s+devices\b/i, /\blisa\s+su\b/i, /\$amd\b/i] },
   { tag: '#INTC', names: [/\bintel\b/i, /\$intc\b/i, /\(intc\)/i, /nasdaq:\s*intc/i] },
   { tag: '#TSM', names: [/\btsmc\b/i, /\btaiwan\s+semi(?:conductor)?\b/i, /\$tsm\b/i, /\(tsm\)/i, /nyse:\s*tsm/i] },
+  { tag: '#AMAT', names: [/\bapplied\s+materials\b/i, /\bamat\b/i, /\$amat\b/i] },
+  { tag: '#LRCX', names: [/\blam\s+research\b/i, /\blrcx\b/i, /\$lrcx\b/i] },
   { tag: '#SNDK', names: [/\bsandisk\b/i, /\bsndk\b/i, /\$sndk\b/i] },
   { tag: '#SNPS', names: [/\bsynopsys\b/i, /\bsnps\b/i, /\$snps\b/i] },
   { tag: '#ANET', names: [/\barista(?:\s+networks)?\b/i, /\banet\b/i, /\$anet\b/i] },
@@ -120,6 +134,7 @@ export const TAG_RULES = [
   { tag: '#QTS', names: [/\bqts\s+realty\b/i, /\bqts\s+data\s+centers?\b/i, /\bqts\s+issuer\b/i, /\$qts\b/i] },
 
   // AI, Space, Cloud, SaaS, Data
+  { tag: '#OPENAI', names: [/\bopenai\b/i, /\bchatgpt\b/i, /\bsam\s+altman\b/i, /\bgpt-?\d/i] },
   { tag: '#ANT', names: [/\banthropic\b/i, /\bclaude\b/i, /\$ant\b/i, /\(ant\)/i, /nasdaq:\s*ant/i] },
   { tag: '#SPCX', names: [/\bspacex\b/i, /\bstarlink\b/i, /\bspace\s+exploration\s+technologies\b/i, /\bspcx\b/i, /\$spcx\b/i] },
   { tag: '#SNOW', names: [/\bsnowflake\b/i, /\$snow\b/i, /\(snow\)/i, /nyse:\s*snow/i] },
@@ -210,11 +225,17 @@ export const TAG_RULES = [
 
 export const DEFAULT_CONFIG = {
   channelId: '@buqa_news',
+  mode: 'digest', // 'digest' | 'single'
+  digestIntervalMinutes: 240, // 4 hours = 6 digests/day
+  digestMaxItems: 12,
+  digestMaxPerTicker: 2,
+  digestLookbackMinutes: 300, // 5h window covers slight scheduling jitter
   maxPostsPerRun: 5,
   initialSeedCount: 3,
   maxAgeMinutes: 180,
   seenLimit: 1000,
   strictTickerFilter: true,
+  weeklyIntervalDays: 7,
   displayTimezone: 'Europe/Moscow',
   displayTzLabel: 'МСК',
 };
