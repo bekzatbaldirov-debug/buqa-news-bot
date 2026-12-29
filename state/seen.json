@@ -1,5 +1,381 @@
 [
   {
+    "id": "214371e7-6ca9-3bd1-a081-eba4a1111a1b",
+    "ts": 1798522156000
+  },
+  {
+    "id": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay",
+    "ts": 1798522156000
+  },
+  {
+    "id": "c7064dde-6e0f-38c9-8a31-944bc6c13132",
+    "ts": 1798521602000
+  },
+  {
+    "id": "ab892191-a3b3-388c-b685-0320556bc931",
+    "ts": 1798521602000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/",
+    "ts": 1798521602000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/",
+    "ts": 1798521602000
+  },
+  {
+    "id": "CBMiiAFBVV95cUxOV1J6MTZJNlNGRGg5MVJkWl9NbU55QTg0aVNzNS1uWF9JcDNVWnZ3bHllQU16b1JnaU9QNWxOa1h5RU9pdFp3ckc0emIwZEFSUUFpdWN2YTYydGdzWHF0dFhjbXhSWGtZWnROcWc1bllDem5pS0NwMkR5d2d4V3NzaGlBYThxaGIx",
+    "ts": 1798521571000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1J6MTZJNlNGRGg5MVJkWl9NbU55QTg0aVNzNS1uWF9JcDNVWnZ3bHllQU16b1JnaU9QNWxOa1h5RU9pdFp3ckc0emIwZEFSUUFpdWN2YTYydGdzWHF0dFhjbXhSWGtZWnROcWc1bllDem5pS0NwMkR5d2d4V3NzaGlBYThxaGIx?oc=5",
+    "ts": 1798521571000
+  },
+  {
+    "id": "66d2fc17-6832-375c-ae03-afb5a2731281",
+    "ts": 1798521407000
+  },
+  {
+    "id": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-jensen-huang-and-wife-give-away-132-m-in-shares-for-charity/cNdwKorRaaU",
+    "ts": 1798521407000
+  },
+  {
+    "id": "63472938-fdca-33a6-9ba3-5a2123eb7615",
+    "ts": 1798520886000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html",
+    "ts": 1798520886000
+  },
+  {
+    "id": "79c34320-3c27-3bb1-aa81-8d6f81e36994",
+    "ts": 1798520612000
+  },
+  {
+    "id": "https://stocktwits.com/news-articles/markets/equity/dis-imax-dkng-hood-flut-super-bowl-2027-2-january-catalysts-to-watch/cNdwKQlRaax",
+    "ts": 1798520612000
+  },
+  {
+    "id": "CBMimwFBVV95cUxPQTJ2R0N2eGoxb3Z1aEdsUXdxNU40aWc0SzkxOVIyaWRscDViMzRjOTdVY2tmSzBVUUtDXzdkY0k4b3pLcmdlVkFMNlhDWU5mZlhjNUo1a2lFNWVNYUcyem5fZ25CNlhQZ0lxYmtLaDYwdUloY1BENk1TakJyMHpsS1g3dWpPT3daeEZJWW1WWEJtUDg4U0JpeFhRYw",
+    "ts": 1798520460000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTJ2R0N2eGoxb3Z1aEdsUXdxNU40aWc0SzkxOVIyaWRscDViMzRjOTdVY2tmSzBVUUtDXzdkY0k4b3pLcmdlVkFMNlhDWU5mZlhjNUo1a2lFNWVNYUcyem5fZ25CNlhQZ0lxYmtLaDYwdUloY1BENk1TakJyMHpsS1g3dWpPT3daeEZJWW1WWEJtUDg4U0JpeFhRYw?oc=5",
+    "ts": 1798520460000
+  },
+  {
+    "id": "CBMipgFBVV95cUxQX0pnN2lPX3BnelNleW9veDM0RGpsUEd1OWtFdFlmYmdwSS1vZFpVV2NUY2V6UE1aMHVwR1NjbV9PVGgzRkpFSDlTMjFoeXZYWUpFMFVraGxNRnIzQkk1czZOMlNnbjdtdk9Idk1MeXhuUWEyZjIzSjYtTWJ6MXM2ZUtSY2lLUm5xeVd3djV5TDNrRVdYeWhRVU9KdmlvTDZrZ1o2Z0ln",
+    "ts": 1798519200000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0pnN2lPX3BnelNleW9veDM0RGpsUEd1OWtFdFlmYmdwSS1vZFpVV2NUY2V6UE1aMHVwR1NjbV9PVGgzRkpFSDlTMjFoeXZYWUpFMFVraGxNRnIzQkk1czZOMlNnbjdtdk9Idk1MeXhuUWEyZjIzSjYtTWJ6MXM2ZUtSY2lLUm5xeVd3djV5TDNrRVdYeWhRVU9KdmlvTDZrZ1o2Z0ln?oc=5",
+    "ts": 1798519200000
+  },
+  {
+    "id": "CBMiyAFBVV95cUxQTG81UTNPU0NQNHVZamdFem5PU1hOZTF4N1hXZ2hmbVNBcE9nTWVHOEw2YVByVFJONlJCeVd6bERDTzZfWlVybE55aVdxaGdWd2xVVU5rRUd1TnBRZkRvQUpXalNHS2xQWE1LODU5MjFMdlRuc3dzeTB3dDN0UXR0WHplb1hjZm9xdEt1Unp0Q04xRi1RNlcyU25lOVlBbDI0anpaS2NXaURGMzFCZXBoVm5jNzRNdlNEQVVoN01Iak9VNEZDdXU4MtIBxwFBVV95cUxPZTlQeGNLUGR3OXF5YURQcXFMdHRqZ19XVFVlQ2hXcEhGVDdwN0t3UE9ZSnRUYUgzUk1YRVZiVWI1bU1sY1pPdGxLcDMwWXVPN0ZhVmFJbWNOUi1BeFhLamsxUDYzWWh4djMwU2lpOFJsNHF2eXYyWFZvLU4wZ09fVzNTSU1sZUJrLWZ0YjhEMmozWGhTWk5RdDMyN0JCYTJRX2kwZzh0X2xXcHh4VjctMkRWLXAzZWR5X3c2SG1PMTdYQkZUZW1n",
+    "ts": 1798519076000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTG81UTNPU0NQNHVZamdFem5PU1hOZTF4N1hXZ2hmbVNBcE9nTWVHOEw2YVByVFJONlJCeVd6bERDTzZfWlVybE55aVdxaGdWd2xVVU5rRUd1TnBRZkRvQUpXalNHS2xQWE1LODU5MjFMdlRuc3dzeTB3dDN0UXR0WHplb1hjZm9xdEt1Unp0Q04xRi1RNlcyU25lOVlBbDI0anpaS2NXaURGMzFCZXBoVm5jNzRNdlNEQVVoN01Iak9VNEZDdXU4MtIBxwFBVV95cUxPZTlQeGNLUGR3OXF5YURQcXFMdHRqZ19XVFVlQ2hXcEhGVDdwN0t3UE9ZSnRUYUgzUk1YRVZiVWI1bU1sY1pPdGxLcDMwWXVPN0ZhVmFJbWNOUi1BeFhLamsxUDYzWWh4djMwU2lpOFJsNHF2eXYyWFZvLU4wZ09fVzNTSU1sZUJrLWZ0YjhEMmozWGhTWk5RdDMyN0JCYTJRX2kwZzh0X2xXcHh4VjctMkRWLXAzZWR5X3c2SG1PMTdYQkZUZW1n?oc=5",
+    "ts": 1798519076000
+  },
+  {
+    "id": "48b9d141-81f5-3ff0-bfe6-0c43a47ff2a6",
+    "ts": 1798518860000
+  },
+  {
+    "id": "https://stocktwits.com/news-articles/markets/equity/the-trump-effect-5-things-the-president-said-in-2026-that-moved-markets/cNdwilcRaaw",
+    "ts": 1798518860000
+  },
+  {
+    "id": "8685f28a-14e8-3b72-972c-0470c4781700",
+    "ts": 1798518127000
+  },
+  {
+    "id": "https://finance.yahoo.com/energy/articles/tesla-tsla-signaling-uk-energy-042207432.html",
+    "ts": 1798518127000
+  },
+  {
+    "id": "f29f4d49-bc40-3cc1-995d-5f5de52ee0cd",
+    "ts": 1798518089000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-kmb-bargain-joining-042129989.html",
+    "ts": 1798518089000
+  },
+  {
+    "id": "3b0828d8-7721-3a75-9f82-7496615bdb6b",
+    "ts": 1798518082000
+  },
+  {
+    "id": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html",
+    "ts": 1798518082000
+  },
+  {
+    "id": "CBMi0wFBVV95cUxPQXh1SlpXUHJ6N0FFQnNlVmJYRTdOYUJhbHAxYzJCVVptOXFSQXJFak42VWRiTEVhYmE4LV9XWlRMRjNlc1c2b1UxbVZCX3VjdkZ0LU1VU204cVNhT0FfV3dUS3RzWmVoSjVXUXNVaVVoVnozWkhkVEJQa2tuMlB5aVVIVTgzVy12T3MyNll2Q2d1U1JKNmlSTGFtUWp5VVU4MzBraTlfQTJRTHZGbndkWnNRbnEwVDBGTC1Va3NwUV9pcjhkNnVSRGYwRnU5WkZIV0hv0gHYAUFVX3lxTE9zRGRicFF1bGxUNVFxMmpydGcwSWlORkV5NklDbWluNVdkRk5ieWFRTjEtT0hVLVF6ekZjbWYtUE9LeU9NbnAxVm9DSVc3M0JSbUJUNjhqV1pkWWp5X2VPX21GM1FTVXg5NldCOEg1ZmRET0JaMU03Mm5OT2RDaXRHUU1Ic2s5OTVuRjRFMmxUcDVQelB0VWFMRW1STjZPX1V3NkU0SXNDVldIUmNBbEVxb1JCNWV4T3d1X01fLWRRZkxYSkNEYm1sV1h4WDZMbjM3UllyZi03Xw",
+    "ts": 1798517644000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQXh1SlpXUHJ6N0FFQnNlVmJYRTdOYUJhbHAxYzJCVVptOXFSQXJFak42VWRiTEVhYmE4LV9XWlRMRjNlc1c2b1UxbVZCX3VjdkZ0LU1VU204cVNhT0FfV3dUS3RzWmVoSjVXUXNVaVVoVnozWkhkVEJQa2tuMlB5aVVIVTgzVy12T3MyNll2Q2d1U1JKNmlSTGFtUWp5VVU4MzBraTlfQTJRTHZGbndkWnNRbnEwVDBGTC1Va3NwUV9pcjhkNnVSRGYwRnU5WkZIV0hv0gHYAUFVX3lxTE9zRGRicFF1bGxUNVFxMmpydGcwSWlORkV5NklDbWluNVdkRk5ieWFRTjEtT0hVLVF6ekZjbWYtUE9LeU9NbnAxVm9DSVc3M0JSbUJUNjhqV1pkWWp5X2VPX21GM1FTVXg5NldCOEg1ZmRET0JaMU03Mm5OT2RDaXRHUU1Ic2s5OTVuRjRFMmxUcDVQelB0VWFMRW1STjZPX1V3NkU0SXNDVldIUmNBbEVxb1JCNWV4T3d1X01fLWRRZkxYSkNEYm1sV1h4WDZMbjM3UllyZi03Xw?oc=5",
+    "ts": 1798517644000
+  },
+  {
+    "id": "CBMisgFBVV95cUxONGN3dzFUR0VWbXVta2tiWXN0SmRsdHlMaWE5NXo3U3g3TVlEMnRwOXhvYlJmWk5lWURyQldfZWJOdWlrOXJqREtLSE9WVm9PRFB6QlVUUjZwODc4aUhtZjZuaVI2a2N5dGF4N09DQ250aGZNWlY4Sm5WdS1iMm1mSzJNZW8wYkVIbDQ0aEFad2tRVXpQWnBPSVIwQXhuSkczemlMSVVBaFU1bmdLeUx0REtn",
+    "ts": 1798517400000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGN3dzFUR0VWbXVta2tiWXN0SmRsdHlMaWE5NXo3U3g3TVlEMnRwOXhvYlJmWk5lWURyQldfZWJOdWlrOXJqREtLSE9WVm9PRFB6QlVUUjZwODc4aUhtZjZuaVI2a2N5dGF4N09DQ250aGZNWlY4Sm5WdS1iMm1mSzJNZW8wYkVIbDQ0aEFad2tRVXpQWnBPSVIwQXhuSkczemlMSVVBaFU1bmdLeUx0REtn?oc=5",
+    "ts": 1798517400000
+  },
+  {
+    "id": "1f34df9a-a7e7-3bae-8822-d45dc3fc7684",
+    "ts": 1798516800000
+  },
+  {
+    "id": "https://beincrypto.com/goldman-sachs-nvidia-stock-2027-trades/",
+    "ts": 1798516800000
+  },
+  {
+    "id": "CBMiU0FVX3lxTFBMYVZ3MHZsYUF6RXI4WWlaTE9ZT2dKUHRtclQxMlAzdk9zUVY0djlpNk9HNXVHeVA3aHM3VXF5M3B6WnIyZmdTdmRjbDNIX1lKTWZZ",
+    "ts": 1798516391000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMYVZ3MHZsYUF6RXI4WWlaTE9ZT2dKUHRtclQxMlAzdk9zUVY0djlpNk9HNXVHeVA3aHM3VXF5M3B6WnIyZmdTdmRjbDNIX1lKTWZZ?oc=5",
+    "ts": 1798516391000
+  },
+  {
+    "id": "a4b17be9-6b1c-30ac-9542-dc00cc7f957a",
+    "ts": 1798516340000
+  },
+  {
+    "id": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
+    "ts": 1798516340000
+  },
+  {
+    "id": "CBMijgFBVV95cUxOM2Rhei1WQnlwdzRLbXV5c1dfVUlJUENhczJJNGoyZHNEYV91OXp1b3RrcS1wYXFpS0FkTDhVQndBcTR3dExDSjFtNXlfZGZkeFlITVlZTTFUWlVsdnk0TnpoeDF4RWhwcTgtaUpfN3YtTjZ1Z1lCZ0J6U3dWNTZGeWx4RGl3WVdwX05NOXpB",
+    "ts": 1798516287000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2Rhei1WQnlwdzRLbXV5c1dfVUlJUENhczJJNGoyZHNEYV91OXp1b3RrcS1wYXFpS0FkTDhVQndBcTR3dExDSjFtNXlfZGZkeFlITVlZTTFUWlVsdnk0TnpoeDF4RWhwcTgtaUpfN3YtTjZ1Z1lCZ0J6U3dWNTZGeWx4RGl3WVdwX05NOXpB?oc=5",
+    "ts": 1798516287000
+  },
+  {
+    "id": "de0fdf26-c40a-30cc-8916-5af35fdf7ace",
+    "ts": 1798516202000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/",
+    "ts": 1798516202000
+  },
+  {
+    "id": "CBMingFBVV95cUxOQkw3bjhuZWpjOGJFTzFfdENaRUUtSEFSbjk2djZBSmd5dnhhR0txSEJyZEVzbGNHb3dDN1J0TFd2VVo3WHhTRHdEWm1zVTl6dlJzc3dtWmNIbXVVVFJWX0FWeU1iOUw3WVlJbjFST1VoTXhleFZtTkV5ZW9lRnljMjlHNnYxTEFDZGp0VUNzZlRaVnZPQ1pqZC1MMXM4Zw",
+    "ts": 1798515960000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkw3bjhuZWpjOGJFTzFfdENaRUUtSEFSbjk2djZBSmd5dnhhR0txSEJyZEVzbGNHb3dDN1J0TFd2VVo3WHhTRHdEWm1zVTl6dlJzc3dtWmNIbXVVVFJWX0FWeU1iOUw3WVlJbjFST1VoTXhleFZtTkV5ZW9lRnljMjlHNnYxTEFDZGp0VUNzZlRaVnZPQ1pqZC1MMXM4Zw?oc=5",
+    "ts": 1798515960000
+  },
+  {
+    "id": "CBMirgFBVV95cUxPQk9CTmdtOUlvUjBuRXJlMm5rZGtIeEFjTTdjNGMwa1dUNERCSTJaVE9rcmNYUzhweXdIaklCbHY4S2ptMTlqNjRsUE1WMnBtT3ZaNHo0YWE4OWNUOWFGSGFGenNrVzV1cHRmTDItNGVWWW1jc1c3dnN4Nnk1a3FidklQUjYxWlpGT053ei1VTW5XbTZDYzg1dS1FanlNeGV0dXlqd1VfVmZQRkQ0Vnc",
+    "ts": 1798515120000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQk9CTmdtOUlvUjBuRXJlMm5rZGtIeEFjTTdjNGMwa1dUNERCSTJaVE9rcmNYUzhweXdIaklCbHY4S2ptMTlqNjRsUE1WMnBtT3ZaNHo0YWE4OWNUOWFGSGFGenNrVzV1cHRmTDItNGVWWW1jc1c3dnN4Nnk1a3FidklQUjYxWlpGT053ei1VTW5XbTZDYzg1dS1FanlNeGV0dXlqd1VfVmZQRkQ0Vnc?oc=5",
+    "ts": 1798515120000
+  },
+  {
+    "id": "33d2b53b-3c4d-3846-934e-86c75fe74eb7",
+    "ts": 1798515071000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-hits-wall-2027-033111399.html",
+    "ts": 1798515071000
+  },
+  {
+    "id": "bb71b5fa-1fd9-37cc-b9f9-a7070546cd90",
+    "ts": 1798514402000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/28/3-dividend-stocks-retirees-can-count-on-in-any-market/",
+    "ts": 1798514402000
+  },
+  {
+    "id": "44587646-c5ea-39d1-a69f-0c6656452289",
+    "ts": 1798513744000
+  },
+  {
+    "id": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-kyndryl-holdings-kd-030904241.html",
+    "ts": 1798513744000
+  },
+  {
+    "id": "b48d46aa-cfbf-31ee-acc0-f9cbbd8e93fe",
+    "ts": 1798513734000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-gets-big-030854454.html",
+    "ts": 1798513734000
+  },
+  {
+    "id": "4bc461a9-c1ee-3c95-87ec-e98c1f9cb5dd",
+    "ts": 1798513686000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html",
+    "ts": 1798513686000
+  },
+  {
+    "id": "ee1bdaea-6c27-3e24-b406-49aec394baf7",
+    "ts": 1798513380000
+  },
+  {
+    "id": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate",
+    "ts": 1798513380000
+  },
+  {
+    "id": "78c21d0e-2e10-3a9b-a672-2f3b1b3ab009",
+    "ts": 1798513175000
+  },
+  {
+    "id": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-cuba-attacks-fed-minutes-santa-rally/cNdwgGTRaaA",
+    "ts": 1798513175000
+  },
+  {
+    "id": "ecd7877e-d6ee-32d4-a4f3-74ad7ae6d7b5",
+    "ts": 1798512420000
+  },
+  {
+    "id": "https://247wallst.com/investing/2026/12/28/nike-just-kept-lebron-james-for-life-and-dropped-kevin-durant-a-66-year-old-who-bought-1000-shares-the-day-lebron-signed-in-2003-is-down-1-15-million-from-the-peak-heres-why-the-irs-still-sees-a/",
+    "ts": 1798512420000
+  },
+  {
+    "id": "ba9c0ada-b03c-3db1-af0c-4526ac14ce8e",
+    "ts": 1798512339000
+  },
+  {
+    "id": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html",
+    "ts": 1798512339000
+  },
+  {
+    "id": "2b224703-f476-3b3e-a005-8e907c318e89",
+    "ts": 1798511820000
+  },
+  {
+    "id": "https://www.thestreet.com/investing/stocks/spcx-elon-musk-spacex-reveals-why-it-slowed-starlink-speeds-in-ukraine",
+    "ts": 1798511820000
+  },
+  {
+    "id": "5d041d6d-a983-34db-9440-1defabaa45d4",
+    "ts": 1798510903000
+  },
+  {
+    "id": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF",
+    "ts": 1798510903000
+  },
+  {
+    "id": "f2881a99-7c1a-3599-8b3f-6ed276d6de00",
+    "ts": 1798510802000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/28/6-space-stocks-ranked-from-best-to-worst-for-2027/",
+    "ts": 1798510802000
+  },
+  {
+    "id": "04b61cc0-7286-30b9-8e91-4e001cdb708c",
+    "ts": 1798510071000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/crypto/articles/3-digital-payments-stocks-focus-020751876.html",
+    "ts": 1798510071000
+  },
+  {
+    "id": "97ff79f2-b6a4-30a9-b31e-7fa8ca80ebfd",
+    "ts": 1798509780000
+  },
+  {
+    "id": "https://www.thestreet.com/investing/stocks/little-known-ai-memory-stock-netlist-with-micron-in-its-corner-surges-17",
+    "ts": 1798509780000
+  },
+  {
+    "id": "2787ec8a-2a2b-3b7b-af56-3f486740fe10",
+    "ts": 1798509001000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/",
+    "ts": 1798509001000
+  },
+  {
+    "id": "db14d825-09b5-3573-a261-567f8e60069d",
+    "ts": 1798508220000
+  },
+  {
+    "id": "https://www.thestreet.com/technology/sk-hynix-surprise-chip-move-memory-shortage",
+    "ts": 1798508220000
+  },
+  {
+    "id": "eab6ba56-e796-34f1-95e8-c251a00b6777",
+    "ts": 1798507914000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/28/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell/",
+    "ts": 1798507914000
+  },
+  {
+    "id": "b1cdd897-30b4-3096-bab8-b4d7f4a959f7",
+    "ts": 1798507583000
+  },
+  {
+    "id": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html",
+    "ts": 1798507583000
+  },
+  {
+    "id": "edf03076-ed33-3aaa-a45c-5d4716516d0d",
+    "ts": 1798507203000
+  },
+  {
+    "id": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/",
+    "ts": 1798507203000
+  },
+  {
+    "id": "2cda5c4f-e77a-332d-b22b-1f1b324eb262",
+    "ts": 1798506826000
+  },
+  {
+    "id": "https://www.tikr.com/blog/uber-will-buy-100-of-rivians-500k-car-capacity-if-it-solves-autonomy-per-jason-calacanis-time-to-buy-rivian?ref=yahoofinance&tlnk=yf-261228-pr9mx5p4",
+    "ts": 1798506826000
+  },
+  {
+    "id": "ed0d731f-a224-390d-bf5c-a61a2af370e4",
+    "ts": 1798506408000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-why-getting-010648964.html",
+    "ts": 1798506408000
+  },
+  {
+    "id": "cf83e39b-0364-316a-9cd7-d772f79f0b80",
+    "ts": 1798506354000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-removed-nasdaq-100-010554848.html",
+    "ts": 1798506354000
+  },
+  {
+    "id": "f13bbef5-457b-349c-9c1b-615c76088435",
+    "ts": 1798505417000
+  },
+  {
+    "id": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr",
+    "ts": 1798505417000
+  },
+  {
+    "id": "8e823e65-c210-34e5-be89-87c000bd74a4",
+    "ts": 1798505415000
+  },
+  {
+    "id": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq",
+    "ts": 1798505415000
+  },
+  {
     "id": "7d48dda4-4141-3360-ba46-9728e80ca670",
     "ts": 1798500002000
   },
