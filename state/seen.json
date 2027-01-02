@@ -1,5 +1,453 @@
 [
   {
+    "id": "4b453f97-0d64-3dfc-8397-f5047aa47f68",
+    "ts": 1798906003000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/tesla-says-sold-record-number-160643432.html",
+    "ts": 1798906003000
+  },
+  {
+    "id": "58d77a81-5be0-31b5-be00-451706729ce9",
+    "ts": 1798905673000
+  },
+  {
+    "id": "https://247wallst.com/personal-finance/2027/01/02/she-spends-45000-on-amazon-in-six-months-getting-ready-to-apply-for-medicaid-at-79-her-receipts-show-only-totals-and-that-delays-her-nursing-home-coverage/",
+    "ts": 1798905673000
+  },
+  {
+    "id": "a5e83fa9-5570-3cfa-b0bc-41f238da2cae",
+    "ts": 1798905457000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/goldman-sees-amazons-aws-ai-sales-nearly-quintupling-to-137-billion-by-2028/",
+    "ts": 1798905457000
+  },
+  {
+    "id": "206a7bcd-7fe8-355c-a971-26d2a04f6f42",
+    "ts": 1798905393000
+  },
+  {
+    "id": "https://www.tikr.com/blog/a-400000-portfolio-in-portland-general-electric-nike-and-regions-financial-pays-19711-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-270102-2f455vw6",
+    "ts": 1798905393000
+  },
+  {
+    "id": "298058b2-a0cf-3ea0-81e8-7f6c15f54a7a",
+    "ts": 1798905004000
+  },
+  {
+    "id": "https://www.trefis.com/stock/spy/articles/640858/what-does-an-hour-of-your-work-buy/2027-01-02",
+    "ts": 1798905004000
+  },
+  {
+    "id": "709fcabb-7380-31c6-941f-f30a0931c873",
+    "ts": 1798904784000
+  },
+  {
+    "id": "https://www.trefis.com/stock/mu/articles/640885/micron-fell-nearly-10-market-sector-or-micron/2027-01-02",
+    "ts": 1798904784000
+  },
+  {
+    "id": "34edb7a4-3f31-3f05-9f73-7898abe0d07e",
+    "ts": 1798904565000
+  },
+  {
+    "id": "https://www.tikr.com/blog/every-dollar-of-ai-capex-brings-a-five-six-dollar-multiply-per-dan-ives-nvidia-isnt-the-only-winner?ref=yahoofinance&tlnk=yf-270102-gfvj65x8",
+    "ts": 1798904565000
+  },
+  {
+    "id": "ec32bf2a-8d70-3b02-a22f-5865a0444e91",
+    "ts": 1798904278000
+  },
+  {
+    "id": "https://www.tikr.com/blog/amazon-may-over-rotate-a-little-bit-on-ai-admits-its-ceo-its-free-cash-flow-already-shows-the-cost?ref=yahoofinance&tlnk=yf-270102-6j67fvrc",
+    "ts": 1798904278000
+  },
+  {
+    "id": "CBMiowFBVV95cUxNRE1WTmdhOG4zNmczaUpPak55SXd3RjV4ZHNUZXVGNGdRbmxEdElVcnlreWoyRzFKZVBwbzJjOC1CRTB5ZWRHc0Z2OUVVbWg4LWF4eWtaVVpmVWhDVEd4M2lxVW45cnUwX3cyYkw0SHFMY1Zqc2RSeXdZTW5lb1JCY1hDSEdneWUxR0NnLXFTeXNLZVZtclJKVUc0bWVlakwzbzRv",
+    "ts": 1798903898000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRE1WTmdhOG4zNmczaUpPak55SXd3RjV4ZHNUZXVGNGdRbmxEdElVcnlreWoyRzFKZVBwbzJjOC1CRTB5ZWRHc0Z2OUVVbWg4LWF4eWtaVVpmVWhDVEd4M2lxVW45cnUwX3cyYkw0SHFMY1Zqc2RSeXdZTW5lb1JCY1hDSEdneWUxR0NnLXFTeXNLZVZtclJKVUc0bWVlakwzbzRv?oc=5",
+    "ts": 1798903898000
+  },
+  {
+    "id": "9cda7449-5dc8-387f-9c15-1f6914145419",
+    "ts": 1798903412000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/tesla-has-14-billion-of-china-sales-riding-on-beijings-next-move/",
+    "ts": 1798903412000
+  },
+  {
+    "id": "CBMiQkFVX3lxTE9QcEowLVFjWHNiWWozcVBla2xHNDJrdVlSTGt0Wlp4SlZrWHR1R3hfZ09rLVpmd2RPT1dTVkhnWjFJUQ",
+    "ts": 1798903375000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9QcEowLVFjWHNiWWozcVBla2xHNDJrdVlSTGt0Wlp4SlZrWHR1R3hfZ09rLVpmd2RPT1dTVkhnWjFJUQ?oc=5",
+    "ts": 1798903375000
+  },
+  {
+    "id": "fe87d714-13e4-316e-8268-53ff07c8f4bc",
+    "ts": 1798903269000
+  },
+  {
+    "id": "https://www.tikr.com/blog/oracle-is-the-large-cap-dan-ives-is-more-cautious-on-as-its-debt-climbs-time-to-sell?ref=yahoofinance&tlnk=yf-270102-7h2xwx28",
+    "ts": 1798903269000
+  },
+  {
+    "id": "b2956384-895e-3a62-a16c-e9f6759a6df0",
+    "ts": 1798903259000
+  },
+  {
+    "id": "https://www.tikr.com/blog/galaxy-digital-stock-falls-freeport-copper-tariff?ref=yahoofinance&tlnk=yf-270102-9w433cwv",
+    "ts": 1798903259000
+  },
+  {
+    "id": "2f2384e7-a9b4-34bd-9e73-2301546c1a77",
+    "ts": 1798903240000
+  },
+  {
+    "id": "https://www.tikr.com/blog/super-micro-computer-fell-16-in-2026-while-micron-rose-123-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-v47hq5jx",
+    "ts": 1798903240000
+  },
+  {
+    "id": "04dd1958-9d74-3228-8aa2-71f28928d88e",
+    "ts": 1798903233000
+  },
+  {
+    "id": "https://www.tikr.com/blog/tsmc-rose-37-in-2026-and-marvell-79-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-m296rw5r",
+    "ts": 1798903233000
+  },
+  {
+    "id": "73b2106d-940a-3c21-8621-66b785689b9a",
+    "ts": 1798902781000
+  },
+  {
+    "id": "https://www.fool.com/investing/2027/01/02/amazon-and-nvidia-stock-both-came-back-from-drops-of-about-90-can-the-trade-desk-do-it-too/",
+    "ts": 1798902781000
+  },
+  {
+    "id": "be5fd5f1-d984-3646-ac46-7cb33e74e88e",
+    "ts": 1798902527000
+  },
+  {
+    "id": "https://finance.yahoo.com/technology/ai/articles/tsmc-stock-2-asian-ai-150847254.html",
+    "ts": 1798902527000
+  },
+  {
+    "id": "01fdfb0d-e760-3c03-bafe-287f3779cd43",
+    "ts": 1798902488000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/bank-of-americas-ceo-already-warned-of-a-10-fee-drop-is-the-stock-a-buy-anyway/",
+    "ts": 1798902488000
+  },
+  {
+    "id": "36fcee13-d1ef-3f27-b292-eef69cc1022b",
+    "ts": 1798902419000
+  },
+  {
+    "id": "https://www.tikr.com/blog/the-cheapest-of-these-5-software-stocks-trades-at-10x-forward-earnings-is-it-the-best-buy?ref=yahoofinance&tlnk=yf-270102-4m5gw49h",
+    "ts": 1798902419000
+  },
+  {
+    "id": "f69ed3d8-2f26-3a2c-a952-d8ba726b48f8",
+    "ts": 1798902401000
+  },
+  {
+    "id": "https://www.tikr.com/blog/coreweave-fell-31-in-2026-and-nebius-1-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-8vm5hw3p",
+    "ts": 1798902401000
+  },
+  {
+    "id": "c576601f-57f2-36aa-a1cc-8cd8ee4aef9c",
+    "ts": 1798902302000
+  },
+  {
+    "id": "https://www.fool.com/investing/2027/01/02/got-usd1-000-to-invest-1-no-brainer-quantum-computing-stock-to-buy-in-2027/",
+    "ts": 1798902302000
+  },
+  {
+    "id": "38e8bfbc-5dc5-3bfb-ac44-20c67d477274",
+    "ts": 1798901582000
+  },
+  {
+    "id": "https://www.fool.com/investing/2027/01/02/if-you-d-invested-usd5-000-in-the-vanguard-s-and-p-500-etf-voo-15-years-ago-here-s-what-you-d-have-today/",
+    "ts": 1798901582000
+  },
+  {
+    "id": "68e4a030-df90-3ac3-9d76-7740fea1b8e6",
+    "ts": 1798901567000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/oracle-stock-is-66-off-its-record-at-12-times-forward-earnings-buy-the-dip/",
+    "ts": 1798901567000
+  },
+  {
+    "id": "931b858f-9acc-320b-94ab-221e59c39ecc",
+    "ts": 1798900627000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/the-pentagons-2-84-billion-spacex-ai-deal-is-listed-as-experimental-purchases/",
+    "ts": 1798900627000
+  },
+  {
+    "id": "CBMic0FVX3lxTFB1Nlk2ZmRTMVBEREYzUFhxbW5UcThuUWFzTWJTYWh4S0hCY1BoSUdaeEVGYjU2SGtFSl9mVElPdVZZMk5SMm03RU40UTlKbVk5Tlh6Ui1CM3VtcHdCWHltc2dpRHRqTTl6SU5aVW1vVnFoLTA",
+    "ts": 1798900475000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Nlk2ZmRTMVBEREYzUFhxbW5UcThuUWFzTWJTYWh4S0hCY1BoSUdaeEVGYjU2SGtFSl9mVElPdVZZMk5SMm03RU40UTlKbVk5Tlh6Ui1CM3VtcHdCWHltc2dpRHRqTTl6SU5aVW1vVnFoLTA?oc=5",
+    "ts": 1798900475000
+  },
+  {
+    "id": "12cb825a-bc46-3873-a403-bddeacff1a14",
+    "ts": 1798900334000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/the-quiet-bank-inside-starbucks-that-most-investors-overlook/",
+    "ts": 1798900334000
+  },
+  {
+    "id": "CBMisgFBVV95cUxNZ3lkQWVVVmlkUnM2ZHJRSGNuSHU1U3pUMzI1eTRQR21RRWVDSVVKSDdyZW9vYjVqLXJVUkZMY1RJU2JCTWVZaVNnLUVvbmpwNGV5a214WlcxVS11cHlna1M4M2F6bi1CSXdZVFF2MDk3YUhIR21PYXg5X1JlblFDV3REbV9wdWNVeHRuMElCTGtpWmUyTTJ2em9GU1FkQU1qMHZXRFFhbV9mTV83a3Y3dWFB",
+    "ts": 1798899140000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3lkQWVVVmlkUnM2ZHJRSGNuSHU1U3pUMzI1eTRQR21RRWVDSVVKSDdyZW9vYjVqLXJVUkZMY1RJU2JCTWVZaVNnLUVvbmpwNGV5a214WlcxVS11cHlna1M4M2F6bi1CSXdZVFF2MDk3YUhIR21PYXg5X1JlblFDV3REbV9wdWNVeHRuMElCTGtpWmUyTTJ2em9GU1FkQU1qMHZXRFFhbV9mTV83a3Y3dWFB?oc=5",
+    "ts": 1798899140000
+  },
+  {
+    "id": "dee1c31a-8d5f-3860-8a09-08029a780063",
+    "ts": 1798898880000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/stocks/articles/tesla-fourth-quarter-2026-production-140800611.html",
+    "ts": 1798898880000
+  },
+  {
+    "id": "15e86a48-0235-36db-abfe-5cc561004c4e",
+    "ts": 1798898856000
+  },
+  {
+    "id": "https://www.tikr.com/blog/musk-cut-off-anthropic-over-tainted-data-then-tesla-signed-a-deal-spacexs-3-billion-a-month-lease-looks-safer?ref=yahoofinance&tlnk=yf-270102-xxcmx6qf",
+    "ts": 1798898856000
+  },
+  {
+    "id": "883830b8-619e-3c2f-a2e7-bf7f65a9ec8d",
+    "ts": 1798898855000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/palantir-stock-at-92-times-forward-earnings-needs-more-than-the-pentagon/",
+    "ts": 1798898855000
+  },
+  {
+    "id": "88e56f37-4bc2-470a-9a5c-d6fc81c5feb2",
+    "ts": 1798898400000
+  },
+  {
+    "id": "CBMikwFBVV95cUxQQkYtZUVDYTdYeHlnaUhiLUxYbmVEX3BZdFVoNmdEZHVuRmM2VGxfNUFmTWJnVlhZRUhrcjNQNTc4OTh2b0R2TGtwQ3BHVUJXd0ZwR3VBZndkWkZ3bnJ1bXhDRXJ2Vlota3F3MUlPNzU4Nmg5UnJLV0lXcEhaeWFKbUtkekJ1NmpxN0xEYzB1RkFDS0E",
+    "ts": 1798898400000
+  },
+  {
+    "id": "https://finance.yahoo.com/markets/article/why-anthropic-wants-ai-regulation--and-how-californias-plan-could-help-its-2-trillion-stock-chart-of-the-day-140000306.html",
+    "ts": 1798898400000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQkYtZUVDYTdYeHlnaUhiLUxYbmVEX3BZdFVoNmdEZHVuRmM2VGxfNUFmTWJnVlhZRUhrcjNQNTc4OTh2b0R2TGtwQ3BHVUJXd0ZwR3VBZndkWkZ3bnJ1bXhDRXJ2Vlota3F3MUlPNzU4Nmg5UnJLV0lXcEhaeWFKbUtkekJ1NmpxN0xEYzB1RkFDS0E?oc=5",
+    "ts": 1798898400000
+  },
+  {
+    "id": "CBMikgFBVV95cUxNc3MxSThfbmtnY0lvNVZmN0ZmcEhtWlZyWEF3NmRlRnhRQndaRG55NmdKa2dKX1ZQQXJEYlBjVWttUFVaNzM5X3I5WDViUDJZN1AtR2NEcW0wZFFmeU11eXBzcjlTclNic3JrMTRhREdvLUt3MHozaVl2b1g4MHphWkh4RjhkWjFvd2tza3Y2TDZKQQ",
+    "ts": 1798898164000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3MxSThfbmtnY0lvNVZmN0ZmcEhtWlZyWEF3NmRlRnhRQndaRG55NmdKa2dKX1ZQQXJEYlBjVWttUFVaNzM5X3I5WDViUDJZN1AtR2NEcW0wZFFmeU11eXBzcjlTclNic3JrMTRhREdvLUt3MHozaVl2b1g4MHphWkh4RjhkWjFvd2tza3Y2TDZKQQ?oc=5",
+    "ts": 1798898164000
+  },
+  {
+    "id": "6d361f00-595a-3a3d-8e8f-c439c84d9a61",
+    "ts": 1798897979000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/anthropic-has-900-billion-of-bills-on-the-books/",
+    "ts": 1798897979000
+  },
+  {
+    "id": "71ecc95f-5caa-399f-9e8d-be65c4491467",
+    "ts": 1798897350000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/walmart-owes-its-suppliers-more-than-everything-on-its-shelves-is-worth/",
+    "ts": 1798897350000
+  },
+  {
+    "id": "977d6409-c4e2-31b0-8ce0-a2f8d3ef8a2c",
+    "ts": 1798897094000
+  },
+  {
+    "id": "https://www.tikr.com/blog/fabrinet-fell-30-in-2026-while-lumentum-rose-61-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-f7463pj6",
+    "ts": 1798897094000
+  },
+  {
+    "id": "0deb725d-2780-3dfd-8e2b-d8c8ca946bc6",
+    "ts": 1798897059000
+  },
+  {
+    "id": "https://www.tikr.com/blog/starbucks-or-wells-fargo-i-can-only-pick-one-dividend-stock-for-the-next-10-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-270102-9q84pcwx",
+    "ts": 1798897059000
+  },
+  {
+    "id": "b4aa2fe4-4b7e-30e9-a1dc-144f6831bc26",
+    "ts": 1798896481000
+  },
+  {
+    "id": "https://www.fool.com/investing/2027/01/02/only-about-1-in-8-families-has-claimed-their-kids-free-spacex-shares-heres-what-2-shares-could-be-worth-in-18-years/",
+    "ts": 1798896481000
+  },
+  {
+    "id": "86593f22-c019-3695-a3d9-38d737cfc78f",
+    "ts": 1798896033000
+  },
+  {
+    "id": "https://www.tikr.com/blog/netlist-is-down-9-from-its-october-high-what-will-it-take-to-get-back-to-7?ref=yahoofinance&tlnk=yf-270102-q86cqrgf",
+    "ts": 1798896033000
+  },
+  {
+    "id": "b9e307ab-990c-3e50-a88d-1e48cd3402bb",
+    "ts": 1798895921000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/apple-reportedly-swallowed-a-30-memory-price-hike-from-samsung/",
+    "ts": 1798895921000
+  },
+  {
+    "id": "CBMiywFBVV95cUxNaVBld1VEVVUyLUVXYzB2RDZ3YXdCcmdrenBCQ2JST1l3LWZCSEpoOW0tbzdvUTVBM1c0ci1LX2RsTTY1bEtwd3Y2V2IwcFluUDg0X2FDZlpqdE8zMEJTbG1LWFBoVXFrUm4wa3FnQmh1MXl4bTdUdDJoTXBMb3JRS0kwLWktdTdKR3JqbnFQRGZySkJ0VmFFeUVHWWdxOTU2Q29GcHh5ejAwcDVzTWllVFRoSlNBSW1DSGpmNGYySklXaU1TX2cwQ3c1VQ",
+    "ts": 1798895596000
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaVBld1VEVVUyLUVXYzB2RDZ3YXdCcmdrenBCQ2JST1l3LWZCSEpoOW0tbzdvUTVBM1c0ci1LX2RsTTY1bEtwd3Y2V2IwcFluUDg0X2FDZlpqdE8zMEJTbG1LWFBoVXFrUm4wa3FnQmh1MXl4bTdUdDJoTXBMb3JRS0kwLWktdTdKR3JqbnFQRGZySkJ0VmFFeUVHWWdxOTU2Q29GcHh5ejAwcDVzTWllVFRoSlNBSW1DSGpmNGYySklXaU1TX2cwQ3c1VQ?oc=5",
+    "ts": 1798895596000
+  },
+  {
+    "id": "6cc970f6-ece6-363b-af9d-c77d9106cdbd",
+    "ts": 1798895202000
+  },
+  {
+    "id": "https://www.tikr.com/blog/amazon-lets-its-first-outside-ai-shopping-agent-in-after-blocking-metas-muse-its-78-billion-ad-business-explains-why?ref=yahoofinance&tlnk=yf-270102-67f34wj5",
+    "ts": 1798895202000
+  },
+  {
+    "id": "08c9b8b2-edb1-375c-82fb-7efd39349fe1",
+    "ts": 1798894991000
+  },
+  {
+    "id": "https://247wallst.com/investing/2027/01/02/robinhood-stock-fell-38-in-2026-and-its-weekend-trading-still-isnt-here/",
+    "ts": 1798894991000
+  },
+  {
+    "id": "fff5e00f-de17-3a4b-8e4e-f1fd352e5a75",
+    "ts": 1798893598000
+  },
+  {
+    "id": "https://www.tikr.com/blog/soundhound-ai-fell-76-in-2026-while-palo-alto-networks-rose-198-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-3qfg3jwc",
+    "ts": 1798893598000
+  },
+  {
+    "id": "7f2bf668-e3bc-3d4b-bad7-3a5d2942b8a8",
+    "ts": 1798893553000
+  },
+  {
+    "id": "https://www.tikr.com/blog/musk-the-cities-on-the-moon-will-need-communications-lunarlink-could-be-spacexs-next-starlink?ref=yahoofinance&tlnk=yf-270102-4rw8mcrm",
+    "ts": 1798893553000
+  },
+  {
+    "id": "16f0774f-5a15-3d88-b7dc-e1c238575d2a",
+    "ts": 1798893442000
+  },
+  {
+    "id": "https://www.tikr.com/blog/hims-hers-fell-63-in-2026-while-moderna-rose-731-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-7g2jqm8r",
+    "ts": 1798893442000
+  },
+  {
+    "id": "e37699e0-92dd-34bd-bff1-719f9b3a063d",
+    "ts": 1798892769000
+  },
+  {
+    "id": "https://www.tikr.com/blog/kla-is-up-10-in-2026-but-56-off-its-high-cramer-warned-of-incredibly-outsized-expectations-time-to-buy?ref=yahoofinance&tlnk=yf-270102-pw6v3p9m",
+    "ts": 1798892769000
+  },
+  {
+    "id": "e7e949c5-8a5f-3392-9fe3-f93e9fd57de0",
+    "ts": 1798892592000
+  },
+  {
+    "id": "https://www.tikr.com/blog/western-digital-and-sandisk-are-down-50-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-r73367w6",
+    "ts": 1798892592000
+  },
+  {
+    "id": "55582df9-28be-3c81-bc97-a19588e79a16",
+    "ts": 1798892528000
+  },
+  {
+    "id": "https://www.tikr.com/blog/nuscale-power-fell-83-in-2026-while-bloom-energy-rose-112-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-494h96hp",
+    "ts": 1798892528000
+  },
+  {
+    "id": "1291f2cc-e106-3cd8-9c8a-5ba8785858be",
+    "ts": 1798891737000
+  },
+  {
+    "id": "https://www.tikr.com/blog/applied-digital-reports-and-8-stocks-go-ex-dividend-this-week-from-jpmorgan-to-oracle-what-to-watch?ref=yahoofinancedividend&tlnk=yf-270102-69jhc8gw",
+    "ts": 1798891737000
+  },
+  {
+    "id": "46cb410f-c781-38ea-b31a-a772097f062c",
+    "ts": 1798891698000
+  },
+  {
+    "id": "https://www.tikr.com/blog/celestica-fell-23-in-2026-while-arista-networks-rose-78-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-rqqm2w2w",
+    "ts": 1798891698000
+  },
+  {
+    "id": "022c0eca-f4dd-350b-8ab4-fd6dd0dd8ca1",
+    "ts": 1798891625000
+  },
+  {
+    "id": "https://www.tikr.com/blog/sofi-fell-54-in-2026-while-visa-rose-29-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-270102-2fgm63jj",
+    "ts": 1798891625000
+  },
+  {
+    "id": "a1f478fa-7340-3311-812c-7ebc77c22e62",
+    "ts": 1798890305000
+  },
+  {
+    "id": "https://finance.yahoo.com/technology/ai/articles/open-source-ai-wont-win-114505346.html",
+    "ts": 1798890305000
+  },
+  {
+    "id": "05b50ace-63d5-3769-85cf-473d5def1fce",
+    "ts": 1798890181000
+  },
+  {
+    "id": "https://www.fool.com/investing/2027/01/02/prediction-usd1-000-invested-in-palantir-will-be-worth-this-much-by-the-end-of-2027/",
+    "ts": 1798890181000
+  },
+  {
+    "id": "56555bc3-19b2-3bcb-8ab4-d2d47f6a9e7b",
+    "ts": 1798889402000
+  },
+  {
+    "id": "550f2245-acba-30ee-8204-bc919a5f2136",
+    "ts": 1798889402000
+  },
+  {
+    "id": "https://www.fool.com/investing/2027/01/02/65-of-berkshire-hathaways-stock-portfolio-sits-in-5-companies-and-2-of-them-beat-the-sp-500-in-2026-which-one-is-the-best-buy-now/",
+    "ts": 1798889402000
+  },
+  {
+    "id": "https://www.fool.com/investing/2027/01/02/2-cybersecurity-stocks-better-buys-crowdstrike-palo-alto-networks-2027/",
+    "ts": 1798889402000
+  },
+  {
     "id": "CBMiekFVX3lxTE9YUjJVMFl1VUFkS05aRngtUFhyQUdSR3U5VXdZc1ZDcU0yUVJPd3NjbWZpWnpmaDdYNUZ0YlJ1cXdGcXcwTkZvWkhtcjNfb3JpZ09tUDlaNTdOcTJRQWl0Tk4xTFNrOFJyQWpMcjhraGU4cGJ2ZTVWYThR",
     "ts": 1798876839000
   },
@@ -3550,453 +3998,5 @@
   {
     "id": "https://finance.yahoo.com/healthcare/articles/recordati-industria-chimica-e-farmaceutica-051057485.html",
     "ts": 1798693857000
-  },
-  {
-    "id": "2e33cfd9-f4ca-38aa-aa69-3f95b9fb8cb5",
-    "ts": 1798693768000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-signaling-10-5-050928037.html",
-    "ts": 1798693768000
-  },
-  {
-    "id": "efffa748-35c8-3f8f-a08f-f5d7dcd7188d",
-    "ts": 1798693762000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1",
-    "ts": 1798693762000
-  },
-  {
-    "id": "4ed87938-b2e8-3d97-ad5f-8d1d5d43359e",
-    "ts": 1798692211000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK",
-    "ts": 1798692211000
-  },
-  {
-    "id": "33c58597-ad85-3725-b74b-4a77e23c261e",
-    "ts": 1798691779000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/after-spyware-debacle-anthropic-makes-security-top-priority-for-2027-bats-for-legislation/cN3GuDQRaX0",
-    "ts": 1798691779000
-  },
-  {
-    "id": "99a91ce1-9071-3042-8c8f-9215571ccc14",
-    "ts": 1798691580000
-  },
-  {
-    "id": "https://www.thestreet.com/automotive/jeff-bezos-backed-tesla-rival-gives-buyers-a-july-2027-problem",
-    "ts": 1798691580000
-  },
-  {
-    "id": "CBMipwFBVV95cUxNZFAyT0RSUUpoMDkyTTZDWlhlTmVLZ3BEQ3JKN0lNblhmcFhxZzdqSEEwS2tKSnBPaTNUZ0NyRDlBWHNiMUlyZXRYcTV5M2NzaGRWcmtRNE5TX2Y1N0xCMnM2UzUtQl8xVDBxdlNCblFDaDBacXZKbXRqUnFPQlQxMU91V2V0TzVVUUo2b1Y3VTg5bFJuZC1TNnVZUzdnOWd4TWRfcGpNbw",
-    "ts": 1798691355000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZFAyT0RSUUpoMDkyTTZDWlhlTmVLZ3BEQ3JKN0lNblhmcFhxZzdqSEEwS2tKSnBPaTNUZ0NyRDlBWHNiMUlyZXRYcTV5M2NzaGRWcmtRNE5TX2Y1N0xCMnM2UzUtQl8xVDBxdlNCblFDaDBacXZKbXRqUnFPQlQxMU91V2V0TzVVUUo2b1Y3VTg5bFJuZC1TNnVZUzdnOWd4TWRfcGpNbw?oc=5",
-    "ts": 1798691355000
-  },
-  {
-    "id": "cc3823c7-c316-3be8-aaef-cfb37e18cef5",
-    "ts": 1798691282000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models/",
-    "ts": 1798691282000
-  },
-  {
-    "id": "CBMiiwJBVV95cUxOVXpmLXZTblQ5cnB2Uk9pVnlpeTgtazdRRXNIOVNqcDB4X3JYN1FESzBHYlNzTWdzQ0Jwb3FjcWxaR0JEd2c4YkQ5Z1VwMlNpby1jaGx0X1lfT0hvUVd5bTdST1UxQkZVbkVqTXhRSGppU05qSDBTSW1RVjcxZWV2dms2UHF1aTQ5WGx4Q3ZFVDB4Um43cnZNd3gtY2MyRUFZSFYzYUhtU2JQOFNiWU4xQnI2X2RJNE9yWXVhVk9rNGRDZnRGOVBCNnNJQkc0cUFibkFNX3VLZ2NoWHVXckdSclJOUUR3VGhYRE9vZDByWGJCWE92X3ZudnUxV1lrLXNYWWpKV1NLXzdnd28",
-    "ts": 1798691068000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVXpmLXZTblQ5cnB2Uk9pVnlpeTgtazdRRXNIOVNqcDB4X3JYN1FESzBHYlNzTWdzQ0Jwb3FjcWxaR0JEd2c4YkQ5Z1VwMlNpby1jaGx0X1lfT0hvUVd5bTdST1UxQkZVbkVqTXhRSGppU05qSDBTSW1RVjcxZWV2dms2UHF1aTQ5WGx4Q3ZFVDB4Um43cnZNd3gtY2MyRUFZSFYzYUhtU2JQOFNiWU4xQnI2X2RJNE9yWXVhVk9rNGRDZnRGOVBCNnNJQkc0cUFibkFNX3VLZ2NoWHVXckdSclJOUUR3VGhYRE9vZDByWGJCWE92X3ZudnUxV1lrLXNYWWpKV1NLXzdnd28?oc=5",
-    "ts": 1798691068000
-  },
-  {
-    "id": "f1214a43-af71-3f75-996f-79be30e48a76",
-    "ts": 1798690858000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/monday-com-mndy-stock-could-042058470.html",
-    "ts": 1798690858000
-  },
-  {
-    "id": "2a51326c-df57-35d2-94ce-24377c8a6f32",
-    "ts": 1798690786000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/affirm-afrm-stock-looks-fully-041946202.html",
-    "ts": 1798690786000
-  },
-  {
-    "id": "6b3a4fae-e887-39e9-af0a-07f037205bbe",
-    "ts": 1798690714000
-  },
-  {
-    "id": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html",
-    "ts": 1798690714000
-  },
-  {
-    "id": "48c8d273-6a69-3f09-8a0c-ec55f02d3131",
-    "ts": 1798690624000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW",
-    "ts": 1798690624000
-  },
-  {
-    "id": "83ea3d65-7855-3d4b-a891-00dcfc5701d0",
-    "ts": 1798690004000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/gen-digital-gen-breaks-ground-040644184.html",
-    "ts": 1798690004000
-  },
-  {
-    "id": "678c7082-7aa3-3bd9-b8b9-809267954f3a",
-    "ts": 1798689863000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/okta-inc-okta-just-surged-040423018.html",
-    "ts": 1798689863000
-  },
-  {
-    "id": "9693ed48-bee7-3da9-a70b-539f624a8768",
-    "ts": 1798689214000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/wall-street-betting-big-netskope-035334848.html",
-    "ts": 1798689214000
-  },
-  {
-    "id": "d594c592-8751-3fc1-8751-93a473ce7870",
-    "ts": 1798689084000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/why-investors-rushing-rubrik-rbrk-035124856.html",
-    "ts": 1798689084000
-  },
-  {
-    "id": "f2a160bc-e776-300b-aee3-bc8bc9e5ba47",
-    "ts": 1798688789000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/avepoint-avpt-just-surged-time-034629095.html",
-    "ts": 1798688789000
-  },
-  {
-    "id": "cb282038-4f85-3235-b46d-077d35adbf80",
-    "ts": 1798688372000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX",
-    "ts": 1798688372000
-  },
-  {
-    "id": "CBMiigFBVV95cUxPbWkza2lhLXRJQ3NiZkJjbzFwTmZsa1A5VGhKVWtVUWNxNUdhSEVXR0p3eW1fVFZLUU5DVkNzc1Vld1MzWFgyNFh3MEJib2NWckwzZE01YzdtOUhLeWhkc1JUbXpSdGNobzFZczkyQ2kwNWZJM2JVYnJ0TnRqaWlCa1pZdFZOUVZMRUE",
-    "ts": 1798687756000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbWkza2lhLXRJQ3NiZkJjbzFwTmZsa1A5VGhKVWtVUWNxNUdhSEVXR0p3eW1fVFZLUU5DVkNzc1Vld1MzWFgyNFh3MEJib2NWckwzZE01YzdtOUhLeWhkc1JUbXpSdGNobzFZczkyQ2kwNWZJM2JVYnJ0TnRqaWlCa1pZdFZOUVZMRUE?oc=5",
-    "ts": 1798687756000
-  },
-  {
-    "id": "91c51e48-45bc-34b6-b99e-139f69ca1786",
-    "ts": 1798687624000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html",
-    "ts": 1798687624000
-  },
-  {
-    "id": "be2ae153-c77e-3221-b67a-7ca3e173f7af",
-    "ts": 1798687457000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa",
-    "ts": 1798687457000
-  },
-  {
-    "id": "db270d58-b384-3623-b1f1-d8c0dfba7dce",
-    "ts": 1798687202000
-  },
-  {
-    "id": "bc7c7f19-d738-3227-95c5-31c76802584c",
-    "ts": 1798687202000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/is-nvidia-the-best-magnificent-seven-stock-to-buy-heading-into-2027/",
-    "ts": 1798687202000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/is-visa-stock-a-buy-sell-or-hold-within-5-of-its-52-week-high/",
-    "ts": 1798687202000
-  },
-  {
-    "id": "e0b2b4c8-1518-3547-8bc9-ccd64bc0c634",
-    "ts": 1798686808000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html",
-    "ts": 1798686808000
-  },
-  {
-    "id": "0cde6a4b-2ac7-3d58-9066-da54aa613df5",
-    "ts": 1798686762000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/missed-snowflake-snow-run-holders-031242461.html",
-    "ts": 1798686762000
-  },
-  {
-    "id": "11064a99-5f4e-3623-914d-934c9d89f5e0",
-    "ts": 1798686302000
-  },
-  {
-    "id": "0b2ded62-593c-3bcc-9319-83c1900455b6",
-    "ts": 1798686302000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/here-s-how-fast-you-could-get-usd100-000-with-the-s-and-p-500-vs-cash-savings-accounts/",
-    "ts": 1798686302000
-  },
-  {
-    "id": "https://www.fool.com/coverage/better-buy/2026/12/30/fastly-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/",
-    "ts": 1798686302000
-  },
-  {
-    "id": "af372f97-cadb-315f-9b49-9153cc07fbe8",
-    "ts": 1798686180000
-  },
-  {
-    "id": "https://www.thestreet.com/economy/jamie-dimon-warns-someones-gonna-get-hurt-as-ai-debt-hits-your-retirement-fund",
-    "ts": 1798686180000
-  },
-  {
-    "id": "3bd533a1-cdbd-33a4-956e-efb45d948dff",
-    "ts": 1798685041000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/cut-them-off-elon-musk-024401743.html",
-    "ts": 1798685041000
-  },
-  {
-    "id": "56b8ff37-e3c1-323e-9ddc-7024f5de3e7d",
-    "ts": 1798684382000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/",
-    "ts": 1798684382000
-  },
-  {
-    "id": "6eef6cc9-7c5c-38b3-98ea-b31c7411ddf9",
-    "ts": 1798683912000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI",
-    "ts": 1798683912000
-  },
-  {
-    "id": "6d0d90b7-928f-3876-aa0b-98e5c07f4128",
-    "ts": 1798683420000
-  },
-  {
-    "id": "https://www.thestreet.com/investing/bank-of-america-sees-412-billion-cybersecurity-market-as-sentinelone-rallies",
-    "ts": 1798683420000
-  },
-  {
-    "id": "5903ace4-d3cd-3909-bc68-dd09709d988d",
-    "ts": 1798682898000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/box-box-market-watching-behind-020818773.html",
-    "ts": 1798682898000
-  },
-  {
-    "id": "CBMiU0FVX3lxTE51S2lrMF9WNDNIXzhzeldDNW1XeDVJOURkX1BYbF9ib2JmV2J3b2Y0QWY0cllwR1pHLVF1WjFVNXFyYmp6end4d1Q5YkVfVkZlc3Bj",
-    "ts": 1798682438000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51S2lrMF9WNDNIXzhzeldDNW1XeDVJOURkX1BYbF9ib2JmV2J3b2Y0QWY0cllwR1pHLVF1WjFVNXFyYmp6end4d1Q5YkVfVkZlc3Bj?oc=5",
-    "ts": 1798682438000
-  },
-  {
-    "id": "4fa09011-72a7-3718-8cf5-2c68b5e7f6d4",
-    "ts": 1798682115000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/zscaler-ceo-ai-attacks-cybersecurity-crowdstrike-deal-hackers/cN3GpZTRaX4",
-    "ts": 1798682115000
-  },
-  {
-    "id": "eba85a11-05fc-341a-9d50-282d8884ba87",
-    "ts": 1798681020000
-  },
-  {
-    "id": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
-    "ts": 1798681020000
-  },
-  {
-    "id": "4b3a65a5-7976-39e8-959e-d934166e523e",
-    "ts": 1798680911000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html",
-    "ts": 1798680911000
-  },
-  {
-    "id": "CBMi9gFBVV95cUxOYWRfX013Wl8zMTBhUlZMZXBocG5JQUY4Wld0SDJDQUZRWEsxYWplamxsWlZaNVB2Q1l5X25MYUlPQjNKRGVKZmJnQ09DRElMWnE5UllYRmVQUDVaQ1VSZlBYa3hMYm9ScVNLX3QyVjlscVpid1BkZEtjZTI3bWlWVEdfbVYya0RzZk41NWhXdUVxZk4tZ2lWRXlFZnFtQl8wTk9NS1E3TlNEanl3bWNmdE95VXotaVhUeVRRcGl1dy1tWV9fTnR6Z2w1cUNITEFyRWhyWXkwMnpyMWJhX0oxTndyX1BJZUN4bVdtWHoyMVdZTjZMMEHSAfsBQVVfeXFMUGF0LTA2eHViVUVKVl9EcjNpMmtTMmhTSDdXSTBoWjRLVTBVcUVmdUdCWUVRTUg1eHRQdExydmJqM2tSRDRkS3B2X2hNcDlra1M1cGRpeE1oNFdJRERNQUdXd3I2NTZ5VHljc2FsZVdyZHB6TXFjSUd0V0dvdFBMZkpfVHYxOU5jWjloYnE3T2Vualp2NG5KMDZnMmhEa3FyUm96RmRxS1NpRW51b0NFTGpNM3RsSTZ4TTRrMzVkbE03MFEya1MtbVl5V1hOdUczaFFZek9ZMjVBMElDU2daaVVkYmZ0cHMtMC04N2Vrak03WjRFRGZJc2lMQm8",
-    "ts": 1798680635000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYWRfX013Wl8zMTBhUlZMZXBocG5JQUY4Wld0SDJDQUZRWEsxYWplamxsWlZaNVB2Q1l5X25MYUlPQjNKRGVKZmJnQ09DRElMWnE5UllYRmVQUDVaQ1VSZlBYa3hMYm9ScVNLX3QyVjlscVpid1BkZEtjZTI3bWlWVEdfbVYya0RzZk41NWhXdUVxZk4tZ2lWRXlFZnFtQl8wTk9NS1E3TlNEanl3bWNmdE95VXotaVhUeVRRcGl1dy1tWV9fTnR6Z2w1cUNITEFyRWhyWXkwMnpyMWJhX0oxTndyX1BJZUN4bVdtWHoyMVdZTjZMMEHSAfsBQVVfeXFMUGF0LTA2eHViVUVKVl9EcjNpMmtTMmhTSDdXSTBoWjRLVTBVcUVmdUdCWUVRTUg1eHRQdExydmJqM2tSRDRkS3B2X2hNcDlra1M1cGRpeE1oNFdJRERNQUdXd3I2NTZ5VHljc2FsZVdyZHB6TXFjSUd0V0dvdFBMZkpfVHYxOU5jWjloYnE3T2Vualp2NG5KMDZnMmhEa3FyUm96RmRxS1NpRW51b0NFTGpNM3RsSTZ4TTRrMzVkbE03MFEya1MtbVl5V1hOdUczaFFZek9ZMjVBMElDU2daaVVkYmZ0cHMtMC04N2Vrak03WjRFRGZJc2lMQm8?oc=5",
-    "ts": 1798680635000
-  },
-  {
-    "id": "1fa3652f-98a4-3f97-9b3a-1a24a6fa1027",
-    "ts": 1798680088000
-  },
-  {
-    "id": "https://stocktwits.com/news-articles/markets/equity/is-stock-market-open-new-year-eve-nyse-nasdaq-trading-hours-2027/cN3GYYLRaXd",
-    "ts": 1798680088000
-  },
-  {
-    "id": "621090bf-9273-3d2c-8066-e228fc483d2e",
-    "ts": 1798680063000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/is-spacex-the-best-space-stock-for-2027-not-so-fast/",
-    "ts": 1798680063000
-  },
-  {
-    "id": "8264f104-3d4f-31bf-9bea-0202d3390261",
-    "ts": 1798680003000
-  },
-  {
-    "id": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/",
-    "ts": 1798680003000
-  },
-  {
-    "id": "d065025a-92e8-3af4-86df-67965d9a3e20",
-    "ts": 1798679433000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/ai-contract-wins-cloudflare-net-011033032.html",
-    "ts": 1798679433000
-  },
-  {
-    "id": "625e5e50-51e7-309e-968c-e5342f5efd22",
-    "ts": 1798679359000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-run-too-far-010919458.html",
-    "ts": 1798679359000
-  },
-  {
-    "id": "CBMidkFVX3lxTE9qc18wU0JYRXlxeG9uUGozUE5na3pqWmc0ejF0SjBOTHRwTHNpZENTWDBWS2gzSHhVZEgxZkVMUG9uMU9ESUlLeW1xV01tX3FDWWN5S0lCMGE2dnlvREdpVy1za25rZkpTdG91aWU5T19henFpQkE",
-    "ts": 1798679160000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qc18wU0JYRXlxeG9uUGozUE5na3pqWmc0ejF0SjBOTHRwTHNpZENTWDBWS2gzSHhVZEgxZkVMUG9uMU9ESUlLeW1xV01tX3FDWWN5S0lCMGE2dnlvREdpVy1za25rZkpTdG91aWU5T19henFpQkE?oc=5",
-    "ts": 1798679160000
-  },
-  {
-    "id": "CBMifEFVX3lxTE82dkFWME5BNmhSTGs4RmJhV2p3QldkamJtVXpabGk5cTBJMWxvNzFEcXFSMFJ6Rk1sclZNYkN5dFBNczE5eGY5VHp6aEpGM0lOcnVCaVowOFh0RjdtbFlwV1A3U19uc216OVc0Q2puLTFTM2J2cTVMckVUY1g",
-    "ts": 1798679120000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82dkFWME5BNmhSTGs4RmJhV2p3QldkamJtVXpabGk5cTBJMWxvNzFEcXFSMFJ6Rk1sclZNYkN5dFBNczE5eGY5VHp6aEpGM0lOcnVCaVowOFh0RjdtbFlwV1A3U19uc216OVc0Q2puLTFTM2J2cTVMckVUY1g?oc=5",
-    "ts": 1798679120000
-  },
-  {
-    "id": "d190652c-274f-354e-9914-fb546d52879f",
-    "ts": 1798679086000
-  },
-  {
-    "id": "https://www.trefis.com/stock/cifr/articles/639815/cipher-digital-is-no-longer-just-a-bitcoin-miner/2026-12-30",
-    "ts": 1798679086000
-  },
-  {
-    "id": "CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16",
-    "ts": 1798678800000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16?oc=5",
-    "ts": 1798678800000
-  },
-  {
-    "id": "88019677-9c7a-3620-8552-f4a4d77ec538",
-    "ts": 1798678321000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/",
-    "ts": 1798678321000
-  },
-  {
-    "id": "40301305-1e1c-3bff-bc72-412d2f30ca67",
-    "ts": 1798677425000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/why-rubrik-stock-crushed-the-market-on-wednesday/",
-    "ts": 1798677425000
-  },
-  {
-    "id": "2e6e0f01-f9e0-338c-96f0-90ecefb4d148",
-    "ts": 1798677106000
-  },
-  {
-    "id": "https://www.tikr.com/blog/aggressive-hold-ai-labs-liable-for-the-rules-they-are-already-breaking-demands-bill-gurley-anthropic-is-first-up?ref=yahoofinance&tlnk=yf-261230-fpcxx9gx",
-    "ts": 1798677106000
-  },
-  {
-    "id": "CBMiU0FVX3lxTFA0aFJ4b0xfdmhyRE9mVDM3bE5GT0dXVFlvcENwTkJoQmZpVkM1V29POUxzbnY4VHdDdG9VaVFhLWZBbW1pUkZKenVYQ05qakNLaFBr",
-    "ts": 1798677043000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0aFJ4b0xfdmhyRE9mVDM3bE5GT0dXVFlvcENwTkJoQmZpVkM1V29POUxzbnY4VHdDdG9VaVFhLWZBbW1pUkZKenVYQ05qakNLaFBr?oc=5",
-    "ts": 1798677043000
-  },
-  {
-    "id": "cbdafd04-76eb-3c48-9269-da3482eb3162",
-    "ts": 1798675818000
-  },
-  {
-    "id": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html",
-    "ts": 1798675818000
-  },
-  {
-    "id": "e486907e-acd2-3ecf-934b-2d648c955ae3",
-    "ts": 1798675796000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/wyoming-cyberattack-attention-ai-launch-000956771.html",
-    "ts": 1798675796000
-  },
-  {
-    "id": "0b8f855f-64d8-3d6e-a8cd-fa9216083305",
-    "ts": 1798675771000
-  },
-  {
-    "id": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
-    "ts": 1798675771000
-  },
-  {
-    "id": "137e5828-b971-37b8-84da-ec77cf408a6b",
-    "ts": 1798675590000
-  },
-  {
-    "id": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/",
-    "ts": 1798675590000
-  },
-  {
-    "id": "CBMihAFBVV95cUxQM3J2Z0RsTENubDQ2aXZKSkdxVHhRcDR3MDN6Njl2NEg4TlZFLTZ5UlBLSDd1X25fSUswS0xJLUw1TVhaUlc3cU9rVUpXNzNsT1FucVpYcER1UUVmYTNEZExwSUN1NTY0LUdXcVF3NHk3SXgwOVdQMnFqSmw0TFpSaV91X3E",
-    "ts": 1798675576000
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3J2Z0RsTENubDQ2aXZKSkdxVHhRcDR3MDN6Njl2NEg4TlZFLTZ5UlBLSDd1X25fSUswS0xJLUw1TVhaUlc3cU9rVUpXNzNsT1FucVpYcER1UUVmYTNEZExwSUN1NTY0LUdXcVF3NHk3SXgwOVdQMnFqSmw0TFpSaV91X3E?oc=5",
-    "ts": 1798675576000
   }
 ]
